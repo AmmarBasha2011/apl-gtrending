@@ -1,20 +1,20 @@
 {
-  "name": "gtrending",
-  "package": "gtrending",
-  "version": "1.0.0",
-  "title": "مكتبة gtrending — مكتبة gtrending للغة APL للغة APL",
-  "description": "مكتبة gtrending للغة APL. كلمات عربية للغة APL تلف حزمة gtrending.",
-  "entry": "gtrending_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "gtrending"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "gtrending"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-gtrending"
+ "name": "gtrending",
+ "package": "gtrending",
+ "version": "1.0.0",
+ "title": "مكتبة gtrending للغة APL",
+ "description": "مكتبة gtrending للغة APL. كلمات عربية للغة APL تلف حزمة gtrending.",
+ "entry": "gtrending_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "gtrending"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "gtrending"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-gtrending"
 }
