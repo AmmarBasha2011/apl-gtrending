@@ -3,7 +3,7 @@
  "package": "gtrending",
  "version": "1.0.0",
  "title": "مكتبة gtrending للغة APL",
- "description": "مكتبة gtrending للغة APL. كلمات عربية للغة APL تلف حزمة gtrending.",
+ "description": "متابعة المستودعات الرائجة على GitHub بأسماء عربية: لغات البرمجة وترميزها.",
  "entry": "gtrending_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
